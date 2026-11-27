@@ -1,0 +1,64 @@
+[project]
+name = "concall"
+version = "0.1.0"
+description = "Real-time pipeline that finds earnings-call transcripts on NSE/BSE, extracts them and streams grounded summaries."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.20.1",
+    "curl-cffi>=0.17.0",
+    "defusedxml>=0.7.1",
+    "fastapi>=0.165.0",
+    "google-genai>=3.6.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "pymupdf>=2.2",
+    "pyyaml>=6.0.4",
+    "rapidfuzz>=3.14.6",
+    "sqlalchemy[asyncio]>=2.1.9",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+concall = "concall.cli:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+    "types-pyyaml>=6.0.12.20261122",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.22,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "ASYNC", "RUF"]
+ignore = [
+    "RUF001", "RUF002", "RUF003",  # transcripts are full of curly quotes and en dashes
+    "ASYNC109",  # timeouts are passed down deliberately (per attempt, not per call)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]  # long literal transcript lines read better unwrapped
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["live: calls real external services (skipped unless CONCALL_LIVE_TESTS=1)"]

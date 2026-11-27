@@ -1,0 +1,31 @@
+# No image is built: this pulls the official uv image (Python 3.12 + uv), installs the locked
+# dependencies into a cached volume on first start, and runs the whole pipeline.
+# Then open http://localhost:8000 (UI, API, WebSocket at /ws).
+services:
+  concall:
+    # Official uv image (Python 3.12 + uv), pinned by digest so every run gets the same one.
+    image: ghcr.io/astral-sh/uv:python3.12-bookworm-slim@sha256:e5b65587bce7de595f299855d7385fe7fca39b8a74baa261ba1b7147afa78e58
+    working_dir: /app
+    command: sh -c "uv sync --frozen --no-dev && exec uv run --no-sync concall serve"
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+      DATA_DIR: /data
+      LOG_JSON: "true"
+      UV_PROJECT_ENVIRONMENT: /venv   # keep the container's packages out of the source folder
+      UV_CACHE_DIR: /uv-cache
+      UV_LINK_MODE: copy
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app:ro          # the code, read-only
+      - data:/data          # database, downloaded PDFs, logs, caches
+      - venv:/venv
+      - uv-cache:/uv-cache
+    restart: unless-stopped
+
+volumes:
+  data:
+  venv:
+  uv-cache:

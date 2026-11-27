@@ -1,0 +1,65 @@
+# Companies the watcher tracks. `aliases` help match RSS items, which only carry the company
+# name (no symbol). BSE scrip codes are fixed identifiers; NSE symbols are tickers.
+companies:
+  - name: HDFC Bank Limited
+    nse_symbol: HDFCBANK
+    bse_code: "500180"
+    isin: INE040A01018
+    sector: Banking
+    aliases: [HDFC Bank Ltd]
+
+  - name: ICICI Bank Limited
+    nse_symbol: ICICIBANK
+    bse_code: "532174"
+    isin: INE090A01013
+    sector: Banking
+    aliases: [ICICI Bank Ltd]
+
+  - name: Infosys Limited
+    nse_symbol: INFY
+    bse_code: "500209"
+    isin: INE009A01021
+    sector: IT Services
+    aliases: [Infosys Ltd]
+
+  - name: Tata Consultancy Services Limited
+    nse_symbol: TCS
+    bse_code: "532540"
+    isin: INE467B01029
+    sector: IT Services
+    aliases: [Tata Consultancy Services Ltd, TCS Ltd]
+
+  - name: Maruti Suzuki India Limited
+    nse_symbol: MARUTI
+    bse_code: "532500"
+    isin: INE585B01010
+    sector: Automobiles
+    aliases: [Maruti Suzuki India Ltd]
+
+  - name: Mahindra & Mahindra Limited
+    nse_symbol: M&M
+    bse_code: "500520"
+    isin: INE101A01026
+    sector: Automobiles
+    aliases: [Mahindra & Mahindra Ltd, Mahindra and Mahindra Limited]
+
+  - name: Bajaj Auto Limited
+    nse_symbol: BAJAJ-AUTO
+    bse_code: "532977"
+    isin: INE917I01010
+    sector: Automobiles
+    aliases: [Bajaj Auto Ltd]
+
+  - name: Sun Pharmaceutical Industries Limited
+    nse_symbol: SUNPHARMA
+    bse_code: "524715"
+    isin: INE044A01028
+    sector: Pharmaceuticals
+    aliases: [Sun Pharmaceutical Industries Ltd, Sun Pharma]
+
+  - name: Dr. Reddy's Laboratories Limited
+    nse_symbol: DRREDDY
+    bse_code: "500124"
+    isin: INE089A01023
+    sector: Pharmaceuticals
+    aliases: [Dr. Reddy's Laboratories Ltd, Dr Reddys Laboratories Ltd]

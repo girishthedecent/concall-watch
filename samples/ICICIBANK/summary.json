@@ -1,0 +1,686 @@
+{
+  "company": "ICICI Bank Limited",
+  "nse_symbol": "ICICIBANK",
+  "scrip_code": "532174",
+  "isin": "INE090A01013",
+  "sector": "Banking",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-17",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_23102026175603_NSEBSE23102026.pdf",
+  "sources": [
+    {
+      "exchange": "NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_23102026175603_NSEBSE23102026.pdf",
+      "filed_at": "2026-10-23T18:00:27+05:30",
+      "reference": "ICICI2022_23102026175603_NSEBSE23102026.pdf"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Profit after tax grew 20.1% year-on-year to ₹148.43 billion, driven by a 21.8% increase in core operating profit.",
+      "evidence": [
+        {
+          "quote": "The core operating profit increased by 21.8% year-on-year to 208.05 billion Rupees in this quarter.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "The profit after tax grew by 20.1% year-on-year to 148.43 billion Rupees in this quarter.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "text": "Loan portfolio grew 30.0% year-on-year, while total deposits increased 27.1% following $18 billion in FCNR (B) mobilization.",
+      "evidence": [
+        {
+          "quote": "Total deposits grew by 27.1% year-on-year and 11.8% sequentially at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "The Bank has mobilised gross FCNR (B) deposits of about 18 billion USD, pursuant to Reserve Bank of India’s swap facility.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "The overall loan portfolio including the international branches portfolio grew by 30.0% year-on-year and 12.3% sequentially at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "text": "Net interest margin compressed to 4.18%; management expects further moderation in Q3 before a recovery starts in Q4.",
+      "evidence": [
+        {
+          "quote": "The net interest margin was 4.18% in this quarter compared to 4.36% in the previous quarter and 4.30% in Q2 of last year.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "the full impact would reflect in the third quarter, after which we expect the margins to start moving back up, even based on the current level of policy rates.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "The FCNR (B) deposits were raised during Q2. So, the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        },
+        {
+          "quote": "the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place. But then from Q4, I would expect margins to come back in a healthy way",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "text": "Asset quality remains robust with the net NPA ratio improving to 0.30% and normalized credit costs at 50 basis points.",
+      "evidence": [
+        {
+          "quote": "The net NPA ratio was 0.30% at September 30, 2026 compared to 0.35% at June 30, 2026 and 0.39% at September 30, 2025.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "Adjusting for one-off corporate recoveries, standard asset provision on loans provided against FCNR (B) deposits and seasonality of KCC provisioning, the normalized credit cost to advances would be about 50 basis points.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "Adjusted for all this, we would continue to believe that the credit cost would be upto 50 basis points.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Management sees significant opportunities for risk-calibrated profitable growth and market share expansion across key segments.",
+      "evidence": [
+        {
+          "quote": "Looking ahead, we see many opportunities to drive risk-calibrated profitable growth and grow market share across key segments.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "text": "The mobilization of $18 billion in FCNR (B) deposits is viewed as a one-off opportunity providing long-term funding strength despite transient margin impacts.",
+      "evidence": [
+        {
+          "quote": "I am just rounding off the numbers, about USD 18 billion in all, around USD 10 billion where we have provided loans to the customers, about USD 3.6 billion or so where partner banks have provided loans, and upwards of USD 4 billion, which is really where the customers have put in their own money.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 38
+        },
+        {
+          "quote": "No, we solve for sustainable earnings growth. And yes, as you said, we have indicated at a time when there was a downward rate cycle and we felt that spreads over the rate levels were not sufficient, we did calibrate our growth and which has changed over the last few quarters.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 38
+        },
+        {
+          "quote": "It is an outcome that we are very happy with because if we look at sort of the broad breakup of the deposit mobilisation, and we had given this number shortly after the end of August, we made a public disclosure.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "text": "Corporate growth is driven by genuine client demand and shifts from bond markets rather than temporary liquidity parking.",
+      "evidence": [
+        {
+          "quote": "It is really a response to client demand and our view on pricing. Of course, as in any quarter, there is a mix of working capital drawals, short-term lending and long-term lending in the mix of the book growth.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "text": "Retail loan growth has accelerated to nearly 15%, with mortgages and personal loans reaching mid-teen growth levels.",
+      "evidence": [
+        {
+          "quote": "If you look back, maybe 3 or 4 quarters ago, retail loan growth was running in the single digits, and that has picked up now to close to 15%.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        },
+        {
+          "quote": "And within that, in segments like home loans - the mortgages and personal loans, we have seen quite a steady pickup now back to mid-teen kind of levels.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "text": "The corporate business is not inferior to retail in terms of ROE, benefiting from lower credit costs and strong ancillary transaction banking revenue.",
+      "evidence": [
+        {
+          "quote": "To answer your question, corporate is definitely not worse than retail.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "text": "A chunky corporate recovery was recorded during the quarter, contributing to the financial performance.",
+      "evidence": [
+        {
+          "quote": "Yes, in this quarter, there was one relatively chunky recovery on the corporate side.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Margins are expected to moderate further in Q3 FY2027 due to the full impact of FCNR deposits before moving back up.",
+      "evidence": [
+        {
+          "quote": "the full impact would reflect in the third quarter, after which we expect the margins to start moving back up, even based on the current level of policy rates.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "The FCNR (B) deposits were raised during Q2. So, the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        },
+        {
+          "quote": "the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place. But then from Q4, I would expect margins to come back in a healthy way",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "text": "Credit costs are expected to remain up to 50 basis points for FY2027 after adjusting for one-off items.",
+      "evidence": [
+        {
+          "quote": "Adjusted for all this, we would continue to believe that the credit cost would be upto 50 basis points.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "text": "Management expects to provide an update on the remediation of agriculture portfolio standard asset provisioning within the next two quarters.",
+      "evidence": [
+        {
+          "quote": "Hopefully, we should have an update on that over the next 2 quarters.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Retail Loans",
+      "notes": "Growth accelerated to 15% YoY; jewel loans surged 79.4% YoY while the credit card portfolio declined 9.7% YoY.",
+      "evidence": [
+        {
+          "quote": "Jewel loans grew by 79.4% year-on-year and 4.5% sequentially.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "The credit card portfolio declined by 9.7% year-on-year and 0.2% sequentially.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "If you look back, maybe 3 or 4 quarters ago, retail loan growth was running in the single digits, and that has picked up now to close to 15%.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "segment": "Corporate",
+      "notes": "Growth driven by client demand and working capital needs; segment saw a chunky recovery during the quarter.",
+      "evidence": [
+        {
+          "quote": "Yes, in this quarter, there was one relatively chunky recovery on the corporate side.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        },
+        {
+          "quote": "It is really a response to client demand and our view on pricing. Of course, as in any quarter, there is a mix of working capital drawals, short-term lending and long-term lending in the mix of the book growth.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "segment": "Deposits",
+      "notes": "Total deposits grew 27.1% YoY, though savings deposit growth was softer at 5% YoY.",
+      "evidence": [
+        {
+          "quote": "Total deposits grew by 27.1% year-on-year and 11.8% sequentially at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "Your savings growth, if anything, maybe that's the softer savings deposit growth, that's a soft number, 5% Y-o-Y.",
+          "speaker": "Param Subramanian",
+          "role": "analyst",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "segment": "Treasury",
+      "notes": "Recorded a loss of ₹2.30 billion in Q2 FY2027, reflecting market movements.",
+      "evidence": [
+        {
+          "quote": "There was a treasury loss of 2.30 billion Rupees in this quarter as compared to a gain of 1.51 billion Rupees in the previous quarter and 2.20 billion Rupees in Q2 of last year reflecting market movements.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Profit after tax",
+      "value": "₹148.43 billion",
+      "period": "Q2 FY2027",
+      "context": "grew by 20.1% year-on-year",
+      "evidence": [
+        {
+          "quote": "The profit after tax grew by 20.1% year-on-year to 148.43 billion Rupees in this quarter.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "Core operating profit",
+      "value": "₹208.05 billion",
+      "period": "Q2 FY2027",
+      "context": "increased by 21.8% year-on-year",
+      "evidence": [
+        {
+          "quote": "The core operating profit increased by 21.8% year-on-year to 208.05 billion Rupees in this quarter.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "Overall loan portfolio growth",
+      "value": "30.0%",
+      "period": "Q2 FY2027",
+      "context": "year-on-year expansion including international branches",
+      "evidence": [
+        {
+          "quote": "The overall loan portfolio including the international branches portfolio grew by 30.0% year-on-year and 12.3% sequentially at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "Net interest margin",
+      "value": "4.18%",
+      "period": "Q2 FY2027",
+      "context": "down from 4.36% in the previous quarter",
+      "evidence": [
+        {
+          "quote": "The net interest margin was 4.18% in this quarter compared to 4.36% in the previous quarter and 4.30% in Q2 of last year.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "metric": "Net NPA ratio",
+      "value": "0.30%",
+      "period": "Q2 FY2027",
+      "context": "improved from 0.35% at June 30, 2026",
+      "evidence": [
+        {
+          "quote": "The net NPA ratio was 0.30% at September 30, 2026 compared to 0.35% at June 30, 2026 and 0.39% at September 30, 2025.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "CET-1 ratio",
+      "value": "16.01%",
+      "period": "Q2 FY2027",
+      "context": "reflects a strong capital position",
+      "evidence": [
+        {
+          "quote": "The capital position of the Bank continued to be strong with a CET-1 ratio of 16.01% and total capital adequacy ratio of 16.68% at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "Contingency provisions",
+      "value": "₹131.00 billion",
+      "period": "Q2 FY2027",
+      "context": "represents approximately 0.7% of total advances",
+      "evidence": [
+        {
+          "quote": "In addition, the Bank continues to hold contingency provisions of 131.00 billion Rupees or about 0.7% of total advances at September 30, 2026.",
+          "speaker": "Sandeep Bakhshi",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "metric": "Technology expenses",
+      "value": "11.2%",
+      "period": "H1 FY2027",
+      "context": "as a percentage of total operating expenses",
+      "evidence": [
+        {
+          "quote": "The technology expenses were about 11.2% of our operating expenses in H1 of the current year.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "How will margins trend over the next few quarters given the FCNR impact?",
+      "answer": "Margins will see further moderation in Q3 as the full impact of FCNR deposits hits the average balance sheet, but are expected to recover healthily from Q4 onwards.",
+      "asked_by": "Nitin Aggarwal",
+      "firm": "Motilal Oswal",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "How should one look at the margins now for the next 1 quarter or 2 quarters? Has the impact of FCNR (B) sourcing, which is very heavy for us, has it played out fully in this quarter?",
+          "speaker": "Nitin Aggarwal",
+          "role": "analyst",
+          "page": 34
+        },
+        {
+          "quote": "the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place. But then from Q4, I would expect margins to come back in a healthy way",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "question": "What is driving the strong corporate growth and is it related to temporary FCNR fund parking?",
+      "answer": "Growth is driven by client demand, working capital needs, and shifts from bond and foreign currency markets, rather than temporary liquidity parking.",
+      "asked_by": "Mahrukh Adajania",
+      "firm": "Tara Capital",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "Firstly, on the corporate growth, is it just temporary parking of FCNR funds? Or do we see corporate growth remaining high in the future quarters?",
+          "speaker": "Mahrukh Adajania",
+          "role": "analyst",
+          "page": 29
+        },
+        {
+          "quote": "It is really a response to client demand and our view on pricing. Of course, as in any quarter, there is a mix of working capital drawals, short-term lending and long-term lending in the mix of the book growth.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "question": "Has there been a strategic shift to prioritize NII over NIM given the high volume of FCNR raised?",
+      "answer": "No, the bank solves for sustainable earnings growth. The FCNR was a one-off opportunity providing long-term funding strength despite a transient impact on margins.",
+      "asked_by": "Param Subramanian",
+      "firm": "Investec",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "So, any change in our strategy that has prompted this? As in, from a strategic perspective, are we now prioritizing NII over NIM or any such thing?",
+          "speaker": "Param Subramanian",
+          "role": "analyst",
+          "page": 37
+        },
+        {
+          "quote": "No, we solve for sustainable earnings growth. And yes, as you said, we have indicated at a time when there was a downward rate cycle and we felt that spreads over the rate levels were not sufficient, we did calibrate our growth and which has changed over the last few quarters.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "question": "Does the corporate business have lower RAROC or ROE thresholds compared to retail?",
+      "answer": "The corporate business ROE is not worse than retail; while retail is granular, corporate has lower credit costs and significant ancillary revenue streams like transaction banking.",
+      "asked_by": "Chintan",
+      "firm": "Autonomous",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "Do the two businesses have similar RAROC thresholds that you give out to the businesses? I would assume that the RAROC achieved in retail is higher than in the corporate.",
+          "speaker": "Chintan",
+          "role": "analyst",
+          "page": 40
+        },
+        {
+          "quote": "To answer your question, corporate is definitely not worse than retail.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "question": "Why has the credit card portfolio declined and when will it recover?",
+      "answer": "The decline was due to a seasonal base effect from the previous year. The bank is shifting to a customer-centric lens to establish primariness and expects stable underlying growth.",
+      "asked_by": "Nitin Aggarwal",
+      "firm": "Motilal Oswal",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "Where are we on that and when are we likely to see some recovery in credit card portfolio growth.",
+          "speaker": "Nitin Aggarwal",
+          "role": "analyst",
+          "page": 32
+        },
+        {
+          "quote": "the specific reason for the decline this quarter was that last year, there was a build-up of the book towards the end of September, which this year that will happen during the third quarter and not at the end of Q2.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "question": "Why has gold loan growth slowed down compared to peers?",
+      "answer": "Sequential growth slowed as the bank aligned processes and distribution with new RBI guidelines and operational risk measures; volumes are expected to pick up over time.",
+      "asked_by": "Nitin Aggarwal",
+      "firm": "Motilal Oswal",
+      "answered_by": [
+        "Anindya Banerjee"
+      ],
+      "evidence": [
+        {
+          "quote": "On the gold loans also this quarter, we have seen a much lower growth per se, like versus what we are seeing with some other banks. So, anything to read into that?",
+          "speaker": "Nitin Aggarwal",
+          "role": "analyst",
+          "page": 32
+        },
+        {
+          "quote": "The sequential growth has come off as we have been aligning our processes and the distribution as well as various operational risk management measures towards the new RBI guidelines and making sure that we do the business in full compliance.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 32
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Anticipated further moderation in net interest margins in Q3 FY2027 due to the full impact of FCNR deposits.",
+      "evidence": [
+        {
+          "quote": "The FCNR (B) deposits were raised during Q2. So, the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        },
+        {
+          "quote": "the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place. But then from Q4, I would expect margins to come back in a healthy way",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "text": "Relatively soft savings deposit growth of 5% year-on-year.",
+      "evidence": [
+        {
+          "quote": "Your savings growth, if anything, maybe that's the softer savings deposit growth, that's a soft number, 5% Y-o-Y.",
+          "speaker": "Param Subramanian",
+          "role": "analyst",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "text": "Year-on-year decline in the credit card portfolio due to seasonal base effects.",
+      "evidence": [
+        {
+          "quote": "The credit card portfolio declined by 9.7% year-on-year and 0.2% sequentially.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "the specific reason for the decline this quarter was that last year, there was a build-up of the book towards the end of September, which this year that will happen during the third quarter and not at the end of Q2.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "text": "Slower sequential growth in jewel loans as the bank aligns with new regulatory guidelines.",
+      "evidence": [
+        {
+          "quote": "The sequential growth has come off as we have been aligning our processes and the distribution as well as various operational risk management measures towards the new RBI guidelines and making sure that we do the business in full compliance.",
+          "speaker": "Anindya Banerjee",
+          "role": "management",
+          "page": 32
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "score": 1,
+    "label": "confident",
+    "rationale": "Management expressed confidence in future growth opportunities and dismissed short-term margin fluctuations as 'optical' shifts that do not worry them.",
+    "evidence": [
+      {
+        "quote": "Looking ahead, we see many opportunities to drive risk-calibrated profitable growth and grow market share across key segments.",
+        "speaker": "Sandeep Bakhshi",
+        "role": "management",
+        "page": 21
+      },
+      {
+        "quote": "It is an outcome that we are very happy with because if we look at sort of the broad breakup of the deposit mobilisation, and we had given this number shortly after the end of August, we made a public disclosure.",
+        "speaker": "Anindya Banerjee",
+        "role": "management",
+        "page": 38
+      },
+      {
+        "quote": "But from an overall perspective, as we have said before, this sort of decline in margins for one or two quarters on an optical basis doesn't worry us at all.",
+        "speaker": "Anindya Banerjee",
+        "role": "management",
+        "page": 34
+      }
+    ]
+  },
+  "transcript": {
+    "pages": 42,
+    "words": 6577,
+    "sha256": "b762916a40dc6ed34e0a8d758cffef63ea53f6acffd17fae400a67116e0db4a2",
+    "ocr_pages": [],
+    "warnings": [
+      "Filing contains several calls: a media call (pages 2–19) and the earnings call (from page 20); only the earnings call is used."
+    ]
+  },
+  "provenance": {
+    "schema_version": "1.0",
+    "prompt_versions": {
+      "map": "map-v2",
+      "reduce": "reduce-v2"
+    },
+    "models_used": [
+      "gemini-3-flash-preview"
+    ],
+    "llm_calls": 1,
+    "tokens_in": 4009,
+    "tokens_out": 3806,
+    "chunks": 2,
+    "notes_extracted": 35,
+    "notes_grounded": 35,
+    "notes_dropped": 0,
+    "items_dropped": 0,
+    "generated_at": "2026-11-26T19:17:43+00:00",
+    "duration_s": 15.8
+  }
+}

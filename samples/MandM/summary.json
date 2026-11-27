@@ -1,0 +1,691 @@
+{
+  "company": "Mahindra & Mahindra Limited",
+  "nse_symbol": "M&M",
+  "scrip_code": "500520",
+  "isin": "INE101A01026",
+  "sector": "Automobiles",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-05",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/AmitDodani_11112026185839_Intimation_Transcript_Q2F27_Earningscall_05112026.pdf",
+  "sources": [
+    {
+      "exchange": "NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/AmitDodani_11112026185839_Intimation_Transcript_Q2F27_Earningscall_05112026.pdf",
+      "filed_at": "2026-11-11T18:59:05+05:30",
+      "reference": "AmitDodani_11112026185839_Intimation_Transcript_Q2F27_Earningscall_05112026.pdf"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Q2 consolidated revenue and PAT both grew 25% YoY to ₹57,553 crores and ₹4,588 crore respectively, with RoE reaching 21%.",
+      "evidence": [
+        {
+          "quote": "Starting with consolidated results, revenue at ₹57,553 crores, up 25%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Profit after tax, ₹4,588 crore, 25% as well.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "34% compounded annual growth for EPS, RoE we are at 21%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Auto segment revenue surged 55% driven by SUV demand and ₹1,000 crore in PLI benefits, while Farm segment revenue declined 9%.",
+      "evidence": [
+        {
+          "quote": "Auto up 55%, SUV volume, demand continuing to be strong, PLI plays a role in this number also and offset by commodity inflation.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Farm down 9%, but given everything that's happened in this industry, we'll take this number.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Total, we booked around 1,000 crores of PLI within the quarter.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "text": "Management reduced full-year tractor industry growth outlook to flattish but maintained mid-to-high teens growth guidance for its SUV portfolio.",
+      "evidence": [
+        {
+          "quote": "This is for the full year to clarify. It's not for the second half. It's a full year instead of 5, we're reducing it to flattish.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 6
+        },
+        {
+          "quote": "For SUVs, Mahindra outlook, mid to high teens, we maintain that.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 6
+        },
+        {
+          "quote": "Even in a year with a very strong El-Nino forecast and very reasonable or rather unreasonable monsoon deficit, we are forecasting the industry to be flat.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Management characterized the quarter as resilient, highlighting robust long-term momentum and outperformance across all business segments despite industry headwinds.",
+      "evidence": [
+        {
+          "quote": "The keyword for this quarter is resilience. And you'll see that as we talk about what each of our businesses has done.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "In summary, very strong momentum for scale. You've seen some aspiration numbers that we had presented 2 years ago. And it sounded fairly high flying at that point in time. Today, we can come back and tell you that we are on track for each of these as you've seen what we've achieved so far.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "To mitigate severe commodity inflation, the company implemented price increases of 5% in the Auto segment and 4% in the Farm segment.",
+      "evidence": [
+        {
+          "quote": "We have increased prices in Auto by 5%, in Farm by 4%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Steel is up 17% year-over-year, copper is up 42%, rubber is up 40% and I can just go on.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "text": "A definitive consumer shift is being observed from petrol toward CNG, EVs, and diesel, driven primarily by fuel price sensitivity.",
+      "evidence": [
+        {
+          "quote": "From a powertrain mix point of view, there has been a definitive shift from petrol to CNG and EVs across all categories. I think that is one very visible trend, surprisingly to diesel as well.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 10
+        },
+        {
+          "quote": "From a powertrain mix point of view, there has been a definitive shift from petrol to CNG and EVs across all categories. I think that is one very visible trend, surprisingly to diesel as well.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "text": "EV margins are currently at 9% due to PLI incentives, but management expects to reach ICE-level EBITDA margins through scale and supplier leverage as PLI is phased out.",
+      "evidence": [
+        {
+          "quote": "the journey is going to be PLI is what is getting you to 9% today. PLI, at some point will go, will be replaced by operating leverage to a certain extent.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 15
+        },
+        {
+          "quote": "We would expect the per vehicle profitability to be in line with ICE in the very near future; it's already pretty close.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 16
+        },
+        {
+          "quote": "the journey is going to be PLI is what is getting you to 9% today. PLI, at some point will go, will be replaced by operating leverage to a certain extent. And then over time, pricing power will come in, which should help you get back to similar kind of margins.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "text": "The Aerospace business secured a major long-term contract with Airbus for A320neo fuselage sections, supported by a 10-12 year industry backlog.",
+      "evidence": [
+        {
+          "quote": "Our most recent win has been what we announced, I think one and a half months back, which was a very large package we won from Airbus, where we have now gone into the mainstream skin fuselage for our section for the tail of the largest family of aircraft, which Airbus makes, which is the A320neo family, which is a very long term contract because this is the aircraft where the order book is right now around 10 to 12 years waiting period with Airbus.",
+          "speaker": "Vinod Sahay",
+          "role": "management",
+          "page": 16
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "The company maintains a long-term commitment to 18% RoE and 15% to 20% EPS growth.",
+      "evidence": [
+        {
+          "quote": "We will continue to stay with these commitments, even in tough environments. 15% to 20% EPS growth and 18% RoE is what we continue to stay as a commitment.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Full-year tractor industry growth outlook has been revised downward from 5% to flattish.",
+      "evidence": [
+        {
+          "quote": "This is for the full year to clarify. It's not for the second half. It's a full year instead of 5, we're reducing it to flattish.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 6
+        },
+        {
+          "quote": "Even in a year with a very strong El-Nino forecast and very reasonable or rather unreasonable monsoon deficit, we are forecasting the industry to be flat.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "text": "SUV growth for Mahindra is expected to remain in the mid-to-high teens for the full year.",
+      "evidence": [
+        {
+          "quote": "For SUVs, Mahindra outlook, mid to high teens, we maintain that.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "text": "The LCV industry growth outlook was raised slightly to double digits following a better-than-expected first half.",
+      "evidence": [
+        {
+          "quote": "LCVs, we are increasing it slightly to double digit for the industry, based on the fact that first half has been better than what we thought it would be.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "text": "Mahindra plans to launch one product from the NU_IQ platform annually, with each adding approximately 10,000 units of monthly volume.",
+      "evidence": [
+        {
+          "quote": "The NU_IQ, we already told that one of the product is coming and that will have 10,000 volume per month added. So, the 68 will go to 84 with another 4,000 coming from electric.",
+          "speaker": "Velu",
+          "role": "management",
+          "page": 17
+        },
+        {
+          "quote": "The NU_IQ, we already told that one of the product is coming and that will have 10,000 volume per month added. So, the 68 will go to 84 with another 4,000 coming from electric.",
+          "speaker": "Velu",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "text": "Stricter MOT regulations effective April 2027 are expected to drive a shift from lead-acid e-rickshaws to L5 three-wheeler EVs.",
+      "evidence": [
+        {
+          "quote": "There was one MOT regulation in April 2026 and there is a very strong regulation effective April 2027, after which lead acid e-rickshaws will no longer be allowed to ply in the country.",
+          "speaker": "Suman Mishra",
+          "role": "management",
+          "page": 16
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Auto",
+      "notes": "Revenue grew 55% supported by strong SUV volumes and PLI benefits, though impacted by commodity inflation.",
+      "evidence": [
+        {
+          "quote": "Auto up 55%, SUV volume, demand continuing to be strong, PLI plays a role in this number also and offset by commodity inflation.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Farm",
+      "notes": "Revenue declined 9% in Q2; management noted demand slowdowns specifically in South India and Maharashtra.",
+      "evidence": [
+        {
+          "quote": "Farm down 9%, but given everything that's happened in this industry, we'll take this number.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Gunjan, a lot of the slowdown is south to Maharashtra, and more so Karnataka, Maharashtra.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "segment": "EV",
+      "notes": "Mahindra leads with 12.7% penetration in its operating categories, having sold over 1 lakh units of larger EVs.",
+      "evidence": [
+        {
+          "quote": "Once this tunneling effect is there after 10 or 11% of industry penetration, now Mahindra is leading with 12.7% penetration, and imagine Mahindra has sold already 1 lakh EVs in the EVs that we operate, the bigger EVs.",
+          "speaker": "Velu",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "segment": "Mahindra Finance",
+      "notes": "Recorded 61% growth, following 55% growth in the previous quarter.",
+      "evidence": [
+        {
+          "quote": "Mahindra Finance up 61%, following the previous quarter where it was up 55% as well.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Tech Mahindra",
+      "notes": "Profits increased by 33%, remaining on track with the company's outlined plan.",
+      "evidence": [
+        {
+          "quote": "Tech M on track with the plan that we've outlined, and that's driving good growth and profits up 33%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Accelo",
+      "notes": "Revenue grew 70%, partially driven by prevailing steel prices.",
+      "evidence": [
+        {
+          "quote": "We have Accelo up 70% as well, and their steel prices have had some role to play for Accelo's growth.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Aerospace",
+      "notes": "Secured mainstream skin fuselage contract for Airbus A320neo; global OEMs expected to increase outsourcing by 25% over three years.",
+      "evidence": [
+        {
+          "quote": "Our most recent win has been what we announced, I think one and a half months back, which was a very large package we won from Airbus, where we have now gone into the mainstream skin fuselage for our section for the tail of the largest family of aircraft, which Airbus makes, which is the A320neo family, which is a very long term contract because this is the aircraft where the order book is right now around 10 to 12 years waiting period with Airbus.",
+          "speaker": "Vinod Sahay",
+          "role": "management",
+          "page": 16
+        },
+        {
+          "quote": "So, if you look at Airbus and Boeing, approximately 25% more outsourced in the next three years.",
+          "speaker": "Amit Kumar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Revenue",
+      "value": "₹57,553 crores",
+      "period": "Q2 FY27",
+      "context": "Consolidated growth of 25% YoY",
+      "evidence": [
+        {
+          "quote": "Starting with consolidated results, revenue at ₹57,553 crores, up 25%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "Profit after tax",
+      "value": "₹4,588 crore",
+      "period": "Q2 FY27",
+      "context": "Grew 25% YoY",
+      "evidence": [
+        {
+          "quote": "Profit after tax, ₹4,588 crore, 25% as well.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "RoE",
+      "value": "21%",
+      "period": "Q2 FY27",
+      "context": "Exceeding the long-term target of 18%",
+      "evidence": [
+        {
+          "quote": "34% compounded annual growth for EPS, RoE we are at 21%.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "We will continue to stay with these commitments, even in tough environments. 15% to 20% EPS growth and 18% RoE is what we continue to stay as a commitment.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "PLI Incentive",
+      "value": "₹1,000 crore",
+      "period": "Q2 FY27",
+      "context": "Total incentives booked during the quarter",
+      "evidence": [
+        {
+          "quote": "Total, we booked around 1,000 crores of PLI within the quarter.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "metric": "Monthly Production Capacity",
+      "value": "66,000 units",
+      "period": "Current",
+      "context": "Increased from 17,000 units five years ago",
+      "evidence": [
+        {
+          "quote": "We were at 17,000 at the starting point five years ago. Today at 66,000, so 4x.",
+          "speaker": "Anish Shah",
+          "role": "management",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "metric": "EV Penetration",
+      "value": "12.7%",
+      "period": "Q2 FY27",
+      "context": "Mahindra's leading share in the segments it operates",
+      "evidence": [
+        {
+          "quote": "Once this tunneling effect is there after 10 or 11% of industry penetration, now Mahindra is leading with 12.7% penetration, and imagine Mahindra has sold already 1 lakh EVs in the EVs that we operate, the bigger EVs.",
+          "speaker": "Velu",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Is EV demand primarily driven by fuel prices, and would a drop in crude oil prices pause category growth?",
+      "answer": "Management believes EVs have reached an inflection point where proven annual savings of ₹1.5 to ₹2 lakh and word-of-mouth sustain demand regardless of minor crude price fluctuations.",
+      "asked_by": "Yogesh",
+      "firm": null,
+      "answered_by": [
+        "Rajesh Jejurikar"
+      ],
+      "evidence": [
+        {
+          "quote": "So, now are EVs driven by the fuel prices? Because if the crude falls again, will we have a pause or there is a network effect now?",
+          "speaker": "Yogesh",
+          "role": "analyst",
+          "page": 11
+        },
+        {
+          "quote": "So, irrespective of whether the fuel price is X or 10% more than that, the saving today for customers is real and measurable. So, if you basically have an ability to charge your vehicle, there is no doubt that you're going to save 1.5 to 2 lakh a year",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question": "What is the strategy for localizing EV battery cells?",
+      "answer": "While battery packs are localized, the company is evaluating 'make versus buy' for cells; they are currently comfortable importing as cell prices continue to drop and supply is secure.",
+      "asked_by": "Yogesh",
+      "firm": null,
+      "answered_by": [
+        "Rajesh Jejurikar"
+      ],
+      "evidence": [
+        {
+          "quote": "Will it still be import dependent or what are the in general thoughts around localization?",
+          "speaker": "Yogesh",
+          "role": "analyst",
+          "page": 11
+        },
+        {
+          "quote": "As long as cells are available, and we find a way to de-risk, which is what we're looking at, then you don't necessarily want to put capacity in India if you're getting cells at a good price from overseas.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question": "How will the mix of EVs and subcompact SUVs impact automotive margins?",
+      "answer": "EV and ICE margins are reported separately. Subcompact SUVs are not necessarily low margin as they are positioned as aspirational products.",
+      "asked_by": "Binay",
+      "firm": null,
+      "answered_by": [
+        "Rajesh Jejurikar"
+      ],
+      "evidence": [
+        {
+          "quote": "The reason I'm asking is because we have one electric vehicle coming up, which EVs tend to be a bit margin dilutive. And then we also have more subcompact SUVs coming in, which is a very competitive category.",
+          "speaker": "Binay",
+          "role": "analyst",
+          "page": 12
+        },
+        {
+          "quote": "So, just in your mind, don't take the mix effect of ICE and EV because you are able to see that separately and then, you know, you can derive your own takeaway out of that.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question": "Will the projected 10% decline in tractor volumes for H2 spill over into next year?",
+      "answer": "A shift in the Navratra season is expected to help Q1 next year. While some correction is factored into Q4, inventory levels are not considered abnormally high.",
+      "asked_by": "Rakesh",
+      "firm": null,
+      "answered_by": [
+        "Rajesh Jejurikar"
+      ],
+      "evidence": [
+        {
+          "quote": "Is there not a risk that this spills over in the first half of the next year as well? And an extension of that question is how do you see the industry's inventory level, both your and industry level?",
+          "speaker": "Rakesh",
+          "role": "analyst",
+          "page": 13
+        },
+        {
+          "quote": "The actual retail/delivery slowdown is probably not as bad as -10. So, -10 does factor some inventory correction.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question": "Is the 9% EV margin sustainable and what is the demand trend across cities?",
+      "answer": "Demand is strong across urban and tier 1-3 cities. The 9% margin includes PLI, but management expects scale and supplier leverage to eventually replace PLI and reach ICE-level EBITDA margins.",
+      "asked_by": "Gunjan",
+      "firm": null,
+      "answered_by": [
+        "Amarjyoti Barua"
+      ],
+      "evidence": [
+        {
+          "quote": "Can you give us some sense on where the underlying demand for, let's say, 9S or the rest of the model is, if you were to sort of give a sense on where the demand is in terms of volume? And the margin on EV business is closer to 9% if I recall correctly. Is that the number that we anchor around?",
+          "speaker": "Gunjan",
+          "role": "analyst",
+          "page": 15
+        },
+        {
+          "quote": "the journey is going to be PLI is what is getting you to 9% today. PLI, at some point will go, will be replaced by operating leverage to a certain extent. And then over time, pricing power will come in, which should help you get back to similar kind of margins.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question": "What is the expected impact of the draft BS7 regulations?",
+      "answer": "BS7 will introduce stricter controls and tolerances, but management's initial study suggests it will not have a major impact on their products.",
+      "asked_by": "Raghu",
+      "firm": null,
+      "answered_by": [
+        "Velu"
+      ],
+      "evidence": [
+        {
+          "quote": "And Velu sir, the draft notification for BS7, any initial thoughts in terms of timeline, the stringency, the cost impact and how would you compare it compared to the previous transition of 4 to 6?",
+          "speaker": "Raghu",
+          "role": "analyst",
+          "page": 17
+        },
+        {
+          "quote": "The draft content has come, our team is studying it. We don't expect a major impact on to the products.",
+          "speaker": "Velu",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Severe year-over-year commodity inflation: steel (+17%), copper (+42%), and rubber (+40%).",
+      "evidence": [
+        {
+          "quote": "Steel is up 17% year-over-year, copper is up 42%, rubber is up 40% and I can just go on.",
+          "speaker": "Amarjyoti Barua",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "text": "Tractor demand slowdown in South India and Maharashtra, specifically in Karnataka.",
+      "evidence": [
+        {
+          "quote": "Gunjan, a lot of the slowdown is south to Maharashtra, and more so Karnataka, Maharashtra.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "text": "Significant capacity constraints for 7XO and Scorpio N models, with waiting periods of 5 to 7 months.",
+      "evidence": [
+        {
+          "quote": "7XO has huge waiting period still, 5, 6, 7 months. So, when you look at it, both are bigger products are completely in that mode.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "text": "Potential for tractor volume decline in the second half of the year.",
+      "evidence": [
+        {
+          "quote": "The actual retail/delivery slowdown is probably not as bad as -10. So, -10 does factor some inventory correction.",
+          "speaker": "Rajesh Jejurikar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "score": 2,
+    "label": "very confident",
+    "rationale": "Management repeatedly emphasized resilience and outperformance across all segments, expressing high confidence in scaling aerospace and EV operations despite macro challenges.",
+    "evidence": [
+      {
+        "quote": "The keyword for this quarter is resilience. And you'll see that as we talk about what each of our businesses has done.",
+        "speaker": "Anish Shah",
+        "role": "management",
+        "page": 3
+      },
+      {
+        "quote": "In summary, very strong momentum for scale. You've seen some aspiration numbers that we had presented 2 years ago. And it sounded fairly high flying at that point in time. Today, we can come back and tell you that we are on track for each of these as you've seen what we've achieved so far.",
+        "speaker": "Anish Shah",
+        "role": "management",
+        "page": 3
+      },
+      {
+        "quote": "And the demand for 9S continues to surprise us. As we make and dispatches, it gets sold. It has the lowest, I mean, all the EVs in our portfolio has the lowest stockpile.",
+        "speaker": "Velu",
+        "role": "management",
+        "page": 15
+      },
+      {
+        "quote": "And Vinod's response was, “We have our second plant up and running already. We've got a third plant coming up. And we are ready for plants four, five, six, seven and eight, as soon as you want us to have them.”",
+        "speaker": "Anish Shah",
+        "role": "management",
+        "page": 17
+      }
+    ]
+  },
+  "transcript": {
+    "pages": 18,
+    "words": 12994,
+    "sha256": "28fce627dfaf9e657e656a5b53d36f825a11fc0997ab84f75e058ebdb01b25a9",
+    "ocr_pages": [],
+    "warnings": []
+  },
+  "provenance": {
+    "schema_version": "1.0",
+    "prompt_versions": {
+      "map": "map-v2",
+      "reduce": "reduce-v2"
+    },
+    "models_used": [
+      "gemini-3-flash-preview"
+    ],
+    "llm_calls": 1,
+    "tokens_in": 5142,
+    "tokens_out": 3673,
+    "chunks": 3,
+    "notes_extracted": 54,
+    "notes_grounded": 47,
+    "notes_dropped": 7,
+    "items_dropped": 2,
+    "generated_at": "2026-11-26T19:16:47+00:00",
+    "duration_s": 14.8
+  }
+}

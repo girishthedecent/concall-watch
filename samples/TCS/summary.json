@@ -1,0 +1,877 @@
+{
+  "company": "Tata Consultancy Services Limited",
+  "nse_symbol": "TCS",
+  "scrip_code": "532540",
+  "isin": "INE467B01029",
+  "sector": "IT Services",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-08",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf",
+  "sources": [
+    {
+      "exchange": "NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf",
+      "filed_at": "2026-10-14T16:00:08+05:30",
+      "reference": "TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "TCS reported Q2 revenue of ₹73,188 crore, representing 0.5% sequential and 2.8% year-on-year growth in constant currency.",
+      "evidence": [
+        {
+          "quote": "Revenue for the quarter was ₹73,188 crore.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "In constant currency, revenue grew 0.5% sequentially and 2.8% year-on-year.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "In Q2, our revenue grew 0.5% QoQ in constant currency, with international markets growing strongly at 1.2%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "text": "Annualized AI revenue reached $3.1 billion, now exceeding 10% of total revenue and growing 19% during the quarter.",
+      "evidence": [
+        {
+          "quote": "Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "This quarter, we saw AI revenue grow by 19%, while the traditional non-AI revenue declined.",
+          "speaker": "Ruchi Mukhija",
+          "role": "analyst",
+          "page": 15
+        },
+        {
+          "quote": "What we are seeing is, first of all, when we look at the $3.1 billion annualized revenues, AI revenue is growing across every vertical.",
+          "speaker": "Aarthi Subramanian",
+          "role": "management",
+          "page": 19
+        },
+        {
+          "quote": "Annualized AI services revenue crossed $3.1 billion.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "text": "Operating margins remained stable at 24%, while management maintained its long-term aspirational target of 26% to 28%.",
+      "evidence": [
+        {
+          "quote": "Our operating margins remained stable sequentially at 24%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "Overall, our long-term aspiration remains unchanged, continues to be 26% to 28%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 15
+        },
+        {
+          "quote": "We delivered an operating margin of 24% and net margin of 19%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        },
+        {
+          "quote": "See, we have always called 26%-28% as our guiding beacon, and we would not want to shift away from that.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "text": "Order book TCV for the quarter was US$9.6 billion, excluding the Porsche and Best Buy deals.",
+      "evidence": [
+        {
+          "quote": "TCV for the quarter was US$9.6 billion. This excludes the Porsche and Best Buy deals.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "We had a TCV of $9.6 billion in Q2.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "text": "Management noted a selective demand environment where discretionary programs without near-term value are under scrutiny.",
+      "evidence": [
+        {
+          "quote": "The demand environment has not materially changed since last quarter, and discretionary programs without near-term value remain under scrutiny.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Management sustained growth momentum despite an uneven environment where discretionary spending remains under scrutiny unless it offers near-term value.",
+      "evidence": [
+        {
+          "quote": "The demand environment has not materially changed since last quarter, and discretionary programs without near-term value remain under scrutiny.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "First, we sustained our growth momentum this quarter, despite an environment that remains selective and uneven.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "TCS is confident in its medium-term growth trajectory for international markets based on current TCV, pipeline, and client conversations.",
+      "evidence": [
+        {
+          "quote": "on a medium-term basis, looking at the TCV, looking at the pipeline and the client conversations that we are having, we're confident that growth momentum will continue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 12
+        },
+        {
+          "quote": "looking at the TCV, looking at the pipeline and the client conversations that we are having, we're confident that growth momentum will continue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "text": "AI is viewed as a structural growth opportunity driving modernization and vendor consolidation, particularly within the BFSI sector.",
+      "evidence": [
+        {
+          "quote": "these industries use AI for modernization, and it also creates vendor consolidation opportunities. Also, for instance, if you take BFSI. BFSI is where our AI revenues, the percentage also grew very fast.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "Fourth, AI continues to scale as a structural growth opportunity.\nAnnualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "The company is intentionally investing in capacity and next-generation skills ahead of revenue realization to capture future demand.",
+      "evidence": [
+        {
+          "quote": "It is investing into the capacity for the growth that will come with a lag. And if you look at my commentary in the previous quarters also, we have been calling that out.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 25
+        },
+        {
+          "quote": "I think if you look at some of the new-age skills which we are hiring, first, we need to get them, and then the deployment happens with a lag. So, that's where the capacity creation.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 23
+        },
+        {
+          "quote": "It is investing into the capacity for the growth that will come with a lag. And if you look at my commentary in the previous quarters also, we have been calling that out.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 25
+        },
+        {
+          "quote": "So, we are seeing definitely the demand up, and especially for next-gen skills. So, our hiring is to fulfill and capture the demand.",
+          "speaker": "Sudeep Kunnumal",
+          "role": "management",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "text": "Pricing remains broadly stable across the portfolio, with AI-related revenues generating margins significantly higher than the company average.",
+      "evidence": [
+        {
+          "quote": "But at the same time, we are seeing better pricing on the AI revenues we are generating. And if you take the revenue per employee, you will see there's a slight reduction, not a significant one. So, at an overall portfolio level, the pricing is broadly stable.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 20
+        },
+        {
+          "quote": "On the first one, the $3.1 billion AI revenues which we have are coming in at a much higher margin than our company average.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "text": "A revenue decrease in India was attributed to a project deferral rather than structural issues, with recovery expected in subsequent quarters.",
+      "evidence": [
+        {
+          "quote": "In India, we had a project deferral, which caused this revenue decrease. Otherwise, there's no structural issue, and we are hoping to deliver these projects in subsequent quarters once the projects are reinstated.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "And what we talked about in India, it's not related to any third-party or hardware pass-through. And we expect it'll come back because there was a deferral, but we are very confident it will be back in the medium term.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Management maintains a long-term aspirational operating margin target band of 26% to 28%.",
+      "evidence": [
+        {
+          "quote": "Overall, our long-term aspiration remains unchanged, continues to be 26% to 28%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 15
+        },
+        {
+          "quote": "See, we have always called 26%-28% as our guiding beacon, and we would not want to shift away from that.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 27
+        },
+        {
+          "quote": "See, we have always called 26%-28% as our guiding beacon, and we would not want to shift away from that. That is what rallies us to go towards it, and we are going to keep it at 26%-28%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "text": "The MHP acquisition is expected to dilute margins by approximately 50 basis points in H2 FY27, depending on integration timing.",
+      "evidence": [
+        {
+          "quote": "The acquisition-related dilution, particularly in MHP, is likely to impact by about 50 basis points depending on the timing of closure and when the integration starts.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "text": "Q3 FY27 furloughs are expected to be consistent with historical patterns.",
+      "evidence": [
+        {
+          "quote": "And in Q3, so far from what we are seeing, the furlough will be very similar to the previous years. We don't see any major change.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "text": "New data center capacity is expected to take 18 to 24 months to begin contributing to revenue once contracts are secured.",
+      "evidence": [
+        {
+          "quote": "And it will take about 18 to 24 months before the revenues start kicking in.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 22
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "International Markets",
+      "notes": "Grew 1.2% sequentially in constant currency, led by the UK at 3.5%, while North America and Continental Europe both grew 0.4%.",
+      "evidence": [
+        {
+          "quote": "International revenue grew 1.2% sequentially in constant currency.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "All international markets grew sequentially, led by the United Kingdom at 3.5%, followed by North America and Continental Europe at 0.4% each.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "In Q2, our revenue grew 0.5% QoQ in constant currency, with international markets growing strongly at 1.2%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        },
+        {
+          "quote": "Q2 has been good almost across all parameters except the regional markets. If you compare Q2 and Q1 on international growth, Q1 was almost flattish on international growth, and international growth in Q2 is almost like 1.2%, only offset by the headwind we had in the regional market.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew 2.5% sequentially in constant currency; AI is driving modernization and vendor consolidation in this sector.",
+      "evidence": [
+        {
+          "quote": "BFSI grew 2.5% sequentially in constant currency, while Manufacturing and Technology and Services each grew 3.1%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "these industries use AI for modernization, and it also creates vendor consolidation opportunities. Also, for instance, if you take BFSI. BFSI is where our AI revenues, the percentage also grew very fast.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "segment": "Manufacturing and Technology & Services",
+      "notes": "Both segments recorded sequential constant currency growth of 3.1%.",
+      "evidence": [
+        {
+          "quote": "BFSI grew 2.5% sequentially in constant currency, while Manufacturing and Technology and Services each grew 3.1%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Consumer Business",
+      "notes": "Declined 0.7% sequentially and 1% year-on-year as retail and consumer products remain sensitive to inflation and energy costs.",
+      "evidence": [
+        {
+          "quote": "Consumer Business declined by 0.7% sequentially and 1% year-on-year. Retail and consumer products remain sensitive to inflation, energy costs, and selective consumer spending.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "segment": "AI Services",
+      "notes": "Annualized revenue reached $3.1 billion, growing 19% this quarter and generating margins higher than the company average.",
+      "evidence": [
+        {
+          "quote": "Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "This quarter, we saw AI revenue grow by 19%, while the traditional non-AI revenue declined.",
+          "speaker": "Ruchi Mukhija",
+          "role": "analyst",
+          "page": 15
+        },
+        {
+          "quote": "What we are seeing is, first of all, when we look at the $3.1 billion annualized revenues, AI revenue is growing across every vertical.",
+          "speaker": "Aarthi Subramanian",
+          "role": "management",
+          "page": 19
+        },
+        {
+          "quote": "On the first one, the $3.1 billion AI revenues which we have are coming in at a much higher margin than our company average.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 22
+        },
+        {
+          "quote": "Annualized AI services revenue crossed $3.1 billion.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "segment": "India",
+      "notes": "Revenue decreased due to a project deferral, which management expects to recover in future quarters.",
+      "evidence": [
+        {
+          "quote": "In India, we had a project deferral, which caused this revenue decrease. Otherwise, there's no structural issue, and we are hoping to deliver these projects in subsequent quarters once the projects are reinstated.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "And what we talked about in India, it's not related to any third-party or hardware pass-through. And we expect it'll come back because there was a deferral, but we are very confident it will be back in the medium term.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Revenue",
+      "value": "₹73,188 crore",
+      "period": "Q2 FY27",
+      "context": "reported quarterly revenue",
+      "evidence": [
+        {
+          "quote": "Revenue for the quarter was ₹73,188 crore.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "Revenue growth (CC)",
+      "value": "0.5% QoQ, 2.8% YoY",
+      "period": "Q2 FY27",
+      "context": "growth in constant currency",
+      "evidence": [
+        {
+          "quote": "In constant currency, revenue grew 0.5% sequentially and 2.8% year-on-year.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "In Q2, our revenue grew 0.5% QoQ in constant currency, with international markets growing strongly at 1.2%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "metric": "Operating margin",
+      "value": "24%",
+      "period": "Q2 FY27",
+      "context": "stable sequentially",
+      "evidence": [
+        {
+          "quote": "Our operating margins remained stable sequentially at 24%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "We delivered an operating margin of 24% and net margin of 19%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "metric": "TCV",
+      "value": "US$9.6 billion",
+      "period": "Q2 FY27",
+      "context": "order book excluding Porsche and Best Buy deals",
+      "evidence": [
+        {
+          "quote": "TCV for the quarter was US$9.6 billion. This excludes the Porsche and Best Buy deals.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "We had a TCV of $9.6 billion in Q2.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "metric": "Annualized AI revenue",
+      "value": "$3.1 billion",
+      "period": "Q2 FY27",
+      "context": "crossed 10% of overall revenue",
+      "evidence": [
+        {
+          "quote": "Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "What we are seeing is, first of all, when we look at the $3.1 billion annualized revenues, AI revenue is growing across every vertical.",
+          "speaker": "Aarthi Subramanian",
+          "role": "management",
+          "page": 19
+        },
+        {
+          "quote": "Annualized AI services revenue crossed $3.1 billion.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "metric": "Net margin",
+      "value": "19%",
+      "period": "Q2 FY27",
+      "context": "reported quarterly net margin",
+      "evidence": [
+        {
+          "quote": "Our net margins for the quarter were 19%. DSO stood at 74 days, constant sequentially in dollar terms.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "We delivered an operating margin of 24% and net margin of 19%.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "metric": "LTM Attrition (IT Services)",
+      "value": "13.3%",
+      "period": "Q2 FY27",
+      "context": "decreased 30 basis points sequentially",
+      "evidence": [
+        {
+          "quote": "LTM attrition in IT services reduced by 30 basis points sequentially to 13.3%.",
+          "speaker": "Sudeep Kunnumal",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "metric": "Total workforce",
+      "value": "598,056",
+      "period": "Q2 FY27",
+      "context": "total associates after global onboarding",
+      "evidence": [
+        {
+          "quote": "This quarter, we continue to invest in future-ready talent, onboarding top talent globally, taking our workforce to 598,056 associates.",
+          "speaker": "Sudeep Kunnumal",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "metric": "Cash conversion",
+      "value": "102.2%",
+      "period": "Q2 FY27",
+      "context": "percentage of net income",
+      "evidence": [
+        {
+          "quote": "Our cash conversion remains strong at 102.2% of net income and funds invested at the end of the period stood at $5.98 billion.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "metric": "DSO",
+      "value": "74 days",
+      "period": "Q2 FY27",
+      "context": "constant sequentially in dollar terms",
+      "evidence": [
+        {
+          "quote": "Our net margins for the quarter were 19%. DSO stood at 74 days, constant sequentially in dollar terms.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Is the 25% plus EBIT margin exit target for FY27 still committed despite headwinds like the MHP consolidation?",
+      "answer": "Management will prioritize growth investments and face headwinds from M&A and furloughs, but aims to improve margins using operating levers.",
+      "asked_by": "Ruchi Mukhija",
+      "firm": "ICICI Securities",
+      "answered_by": [
+        "Samir Seksaria"
+      ],
+      "evidence": [
+        {
+          "quote": "In that context, how do we think about the margin commitment we had made around exiting FY27, at 25% plus EBIT margin range?",
+          "speaker": "Ruchi Mukhija",
+          "role": "analyst",
+          "page": 16
+        },
+        {
+          "quote": "While it's an uphill task, we'll continue to endeavor to inch up on our margins.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question": "Are clients moving toward small language models (SLMs) and building application layers to switch between models?",
+      "answer": "Yes, TCS is building 'agent control planes' and 'model harnesses' to allow customers to switch between SLMs, LLMs, or open-source models as needed.",
+      "asked_by": "Vibhor Singhal",
+      "firm": "Nuvama Equities",
+      "answered_by": [
+        "K Krithivasan"
+      ],
+      "evidence": [
+        {
+          "quote": "Are the clients also kind of moving away from the mainstream LLMs to some sort of small language models, where our expertise becomes a very big deciding factor?",
+          "speaker": "Vibhor Singhal",
+          "role": "analyst",
+          "page": 18
+        },
+        {
+          "quote": "we are building applicable model harness so that customers can use either SLM or LLM or open-source, open-weight model based on the need and criticality, and what is the application.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question": "Why are delivery-related costs growing 40% YoY compared to 11-12% revenue growth?",
+      "answer": "These are investments in capacity for future growth and 360-degree solutions; third-party pass-through expenses have remained flat.",
+      "asked_by": "Rishi Jhunjhunwala",
+      "firm": "IIFL Institutional Equities",
+      "answered_by": [
+        "Samir Seksaria"
+      ],
+      "evidence": [
+        {
+          "quote": "For the past 2to 3 quarters, these costs have been growing at almost 40% year-on-year versus your revenues growing at 11%, 12% in rupee terms.",
+          "speaker": "Rishi Jhunjhunwala",
+          "role": "analyst",
+          "page": 25
+        },
+        {
+          "quote": "It is investing into the capacity for the growth that will come with a lag. And if you look at my commentary in the previous quarters also, we have been calling that out.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question": "Is the 26%-28% margin band still realistic given current investment requirements?",
+      "answer": "Management maintains this band as their long-term aspirational target and does not intend to shift away from it.",
+      "asked_by": "Kumar Rakesh",
+      "firm": "BNP Paribas",
+      "answered_by": [
+        "Samir Seksaria"
+      ],
+      "evidence": [
+        {
+          "quote": "So, would we revise the band which gives sense for the floor of the margin where it can potentially fall to give all the investments which the business would need?",
+          "speaker": "Kumar Rakesh",
+          "role": "analyst",
+          "page": 26
+        },
+        {
+          "quote": "See, we have always called 26%-28% as our guiding beacon, and we would not want to shift away from that. That is what rallies us to go towards it, and we are going to keep it at 26%-28%.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question": "What was the nature of the project deferrals in India?",
+      "answer": "The deferrals were not related to hardware or third-party pass-throughs, and management is confident the revenue will return in the medium term.",
+      "asked_by": "Ashwin Mehta",
+      "firm": "Ambit Capital",
+      "answered_by": [
+        "K Krithivasan"
+      ],
+      "evidence": [
+        {
+          "quote": "So, were these deals involving hardware purchases, and given the bump-up in terms of prices there, was that the reason for the deferral?",
+          "speaker": "Ashwin Mehta",
+          "role": "analyst",
+          "page": 27
+        },
+        {
+          "quote": "And what we talked about in India, it's not related to any third-party or hardware pass-through. And we expect it'll come back because there was a deferral, but we are very confident it will be back in the medium term.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question": "Is the increase in subcontracting costs a proxy for visa fee hikes?",
+      "answer": "The increase primarily addresses near-term demand-supply skill mismatches globally, though a portion is linked to visa fee hikes.",
+      "asked_by": "Sudheer Guntupalli",
+      "firm": "Kotak Mahindra Asset Management",
+      "answered_by": [
+        "Samir Seksaria"
+      ],
+      "evidence": [
+        {
+          "quote": "On the subcon increase this quarter, should we see this as a proxy for visa cost, given that we would not have applied for a lot of visas, given the sharp jump in visa fee last year?",
+          "speaker": "Sudheer Guntupalli",
+          "role": "analyst",
+          "page": 13
+        },
+        {
+          "quote": "It is more to meet near-term demand-supply skill mismatches. Some part of it could be linked to visa fee hike also, but not completely.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Selective demand environment where discretionary programs without near-term value face scrutiny.",
+      "evidence": [
+        {
+          "quote": "The demand environment has not materially changed since last quarter, and discretionary programs without near-term value remain under scrutiny.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Inflation and energy costs impacting consumer spending in the Retail and Consumer Products segment.",
+      "evidence": [
+        {
+          "quote": "Consumer Business declined by 0.7% sequentially and 1% year-on-year. Retail and consumer products remain sensitive to inflation, energy costs, and selective consumer spending.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "text": "Cost pressures and increased insourcing affecting discretionary spending in Travel, Transportation, and Hospitality.",
+      "evidence": [
+        {
+          "quote": "Travel, transportation, and hospitality demand remained resilient, but discretionary spending is affected by cost pressure and increased insourcing.",
+          "speaker": "K Krithivasan",
+          "role": "management",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "text": "Anticipated 50 basis point margin dilution from the MHP acquisition in H2 FY27.",
+      "evidence": [
+        {
+          "quote": "The acquisition-related dilution, particularly in MHP, is likely to impact by about 50 basis points depending on the timing of closure and when the integration starts.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "text": "Increased subcontracting costs to address skill mismatches and higher visa fees.",
+      "evidence": [
+        {
+          "quote": "The overall increase in subcon has been across India as well as overseas.\nIt is more to meet near-term demand-supply skill mismatches. Some part of it could be linked to visa fee hike also, but not completely.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "It is more to meet near-term demand-supply skill mismatches. Some part of it could be linked to visa fee hike also, but not completely.",
+          "speaker": "Samir Seksaria",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "score": 1,
+    "label": "confident",
+    "rationale": "Management expressed confidence in their growth momentum and the structural opportunity in AI, while remaining committed to long-term margin targets despite short-term volatility and a selective demand environment.",
+    "evidence": [
+      {
+        "quote": "First, we sustained our growth momentum this quarter, despite an environment that remains selective and uneven.",
+        "speaker": "K Krithivasan",
+        "role": "management",
+        "page": 3
+      },
+      {
+        "quote": "Fourth, AI continues to scale as a structural growth opportunity.\nAnnualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.",
+        "speaker": "K Krithivasan",
+        "role": "management",
+        "page": 3
+      },
+      {
+        "quote": "looking at the TCV, looking at the pipeline and the client conversations that we are having, we're confident that growth momentum will continue.",
+        "speaker": "K Krithivasan",
+        "role": "management",
+        "page": 12
+      },
+      {
+        "quote": "And we expect it'll come back because there was a deferral, but we are very confident it will be back in the medium term.",
+        "speaker": "K Krithivasan",
+        "role": "management",
+        "page": 27
+      },
+      {
+        "quote": "See, we have always called 26%-28% as our guiding beacon, and we would not want to shift away from that.",
+        "speaker": "Samir Seksaria",
+        "role": "management",
+        "page": 27
+      }
+    ]
+  },
+  "transcript": {
+    "pages": 29,
+    "words": 8065,
+    "sha256": "13033ccd2b71c7b60da6b53cdb7c80013366725d8bc36c3a17749503aad8c2fe",
+    "ocr_pages": [],
+    "warnings": []
+  },
+  "provenance": {
+    "schema_version": "1.0",
+    "prompt_versions": {
+      "map": "map-v2",
+      "reduce": "reduce-v2"
+    },
+    "models_used": [
+      "gemini-3-flash-preview"
+    ],
+    "llm_calls": 1,
+    "tokens_in": 4983,
+    "tokens_out": 4952,
+    "chunks": 3,
+    "notes_extracted": 54,
+    "notes_grounded": 51,
+    "notes_dropped": 3,
+    "items_dropped": 0,
+    "generated_at": "2026-11-26T19:17:07+00:00",
+    "duration_s": 19.6
+  }
+}

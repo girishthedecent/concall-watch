@@ -1,0 +1,664 @@
+{
+  "company": "Bajaj Auto Limited",
+  "nse_symbol": "BAJAJ-AUTO",
+  "scrip_code": "532977",
+  "isin": "INE917I01010",
+  "sector": "Automobiles",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-27",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf",
+  "sources": [
+    {
+      "exchange": "NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf",
+      "filed_at": "2026-11-02T16:52:48+05:30",
+      "reference": "lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Achieved record quarterly volumes exceeding 15 lakh units, with revenue surpassing INR20,000 crores and EBITDA exceeding INR4,000 crores.",
+      "evidence": [
+        {
+          "quote": "Volumes exceeded 15 lakh units, revenue surpassed INR20,000 crores, EBITDA exceeded INR4,000 crores and profit after tax also crossed another INR3,000 crores.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "It was a festival of records in Q2, 5 of them at the corporate level, highest ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "The electric vehicle business, including 3-wheelers and Chetak, is now margin accretive at the corporate level.",
+      "evidence": [
+        {
+          "quote": "Significantly, the Chetak portfolio profitability has moved to double digits, in fact, at an overall level, our EV business, which includes 3-wheelers and Chetak is now margin accretive at the corporate level.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "I did mention that we are now at the highest slab of what the PLI scheme does offer. And so, when you look at back half of the year, at least for this year, you should assume that, that level of accrual will come through on our electric business for the back half of the year.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "text": "Export volumes grew 41% year-on-year to a record 7.8 lakh units, with market share rising to 48%.",
+      "evidence": [
+        {
+          "quote": "The BU crossed its highest ever volume of 7.8 lakh units in Q2, a growth of 41% year-on-year.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Our market share in 2 two-wheeler exports from India has increased from 44% in FY26 to 48% in H1.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Management plans to expand monthly capacity to 7,75,000 units and reach 1,000 exclusive Chetak stores within 12 months.",
+      "evidence": [
+        {
+          "quote": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Maybe we will have in about 12 months from now, 1,000 Chetak Exclusive stores.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "text": "Input cost inflation of 3% to 3.5% and deficit monsoons in several states pose risks to future margins and rural demand.",
+      "evidence": [
+        {
+          "quote": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "Yes, there is an issue in many states, Maharashtra, some of the southern states, Northeast, which have been deficit in the monsoon and there's a drought-like condition over there. And this might play out actually more in quarter 4, when the harvests are supposed to happen.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 17
+        },
+        {
+          "quote": "The magnitude of this cost escalation is unprecedented, creating significant pressure on the business with inflation of a scale that we would typically see spread over many years.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Management described Q2 as a \"festival of records\" across volumes, revenue, EBITDA, PAT, and free cash flow.",
+      "evidence": [
+        {
+          "quote": "It was a festival of records in Q2, 5 of them at the corporate level, highest ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "The EV business reached profitability this quarter, supported by achieving the highest slab of the PLI scheme.",
+      "evidence": [
+        {
+          "quote": "I did mention that we are now at the highest slab of what the PLI scheme does offer. And so, when you look at back half of the year, at least for this year, you should assume that, that level of accrual will come through on our electric business for the back half of the year.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "text": "Chetak portfolio profitability has moved to double digits, making the overall EV business margin accretive.",
+      "evidence": [
+        {
+          "quote": "Significantly, the Chetak portfolio profitability has moved to double digits, in fact, at an overall level, our EV business, which includes 3-wheelers and Chetak is now margin accretive at the corporate level.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "A clear economic disparity exists where the weaker section of society has become weaker while the stronger part drives growth.",
+      "evidence": [
+        {
+          "quote": "And this is nothing but a reflection of that unfortunately, the weaker section of the society has become weaker. The stronger part of the society is actually appropriating most of that 6.5% average GDP growth.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "text": "Management is committed to reaching the number one position in the EV segment.",
+      "evidence": [
+        {
+          "quote": "we are not going to leave any stone unturned or whatever to get to the Number 1 position.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "text": "Approximately 80% of new Chetak stores are being opened by existing dealers.",
+      "evidence": [
+        {
+          "quote": "I would say that 80% of the Chetak stores are being put up by existing dealers.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Total monthly capacity to expand from 6,25,000 to 7,75,000 units over the next 6 to 9 months.",
+      "evidence": [
+        {
+          "quote": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Chetak capacity expected to reach 80,000 units per month by Q4.",
+      "evidence": [
+        {
+          "quote": "We are expanding Chetak capacity to 80,000 per month by quarter 4, which will help us get market share and unlock new reach.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "Launch of two new brands to address the 125cc to 250cc segment in FY27.",
+      "evidence": [
+        {
+          "quote": "But through 2 new brands, we will address the 125 to 250 segment and some segments within that, subsegments within that, both in India and globally.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 15
+        },
+        {
+          "quote": "But through 2 new brands, we will address the 125 to 250 segment and some segments within that, subsegments within that, both in India and globally.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "text": "Aim to reach 1,000 Chetak exclusive stores within the next 12 months.",
+      "evidence": [
+        {
+          "quote": "Maybe we will have in about 12 months from now, 1,000 Chetak Exclusive stores.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "text": "EV manufacturing capacity planned to increase to 80,000 units in Q3 FY27.",
+      "evidence": [
+        {
+          "quote": "And then we'll push it up to 80,000 in the next quarter.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "text": "Goal to maintain export volumes at approximately 750,000 units per quarter.",
+      "evidence": [
+        {
+          "quote": "So, I would like to say that our goal is to keep doing 7,50,000. And I'm also saying it with the knowledge that the quarter 3 and to some extent, January, they are the low months in any case",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        },
+        {
+          "quote": "So, I would like to say that our goal is to keep doing 7,50,000. And I'm also saying it with the knowledge that the quarter 3 and to some extent, January, they are the low months in any case because you see some parts of Africa and all of Latin America, Philippines, they celebrate Christmas and those sales retails peak up in December.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Exports",
+      "notes": "Achieved record 7.8 lakh units in Q2 with market share rising to 48% in H1.",
+      "evidence": [
+        {
+          "quote": "The BU crossed its highest ever volume of 7.8 lakh units in Q2, a growth of 41% year-on-year.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "Our market share in 2 two-wheeler exports from India has increased from 44% in FY26 to 48% in H1.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "And that's why I said that we have reached a level of about 750,000, and we will want to keep striking that.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "segment": "3-wheeler",
+      "notes": "Delivered highest ever quarterly volumes of 1.62 lakh units, growing 13% year-on-year.",
+      "evidence": [
+        {
+          "quote": "The business delivered its highest ever quarterly volumes in Q2, achieving sales of 1.62 lakh units and growing year-on-year by 13%.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "segment": "Chetak (EV)",
+      "notes": "Retail sales reached 45,000 units in September; network expanded to 550 exclusive stores.",
+      "evidence": [
+        {
+          "quote": "September was our largest month so far with retail stopping 45,000 unit levels and the Chetak 3503 becoming the highest selling model of electric 2-wheelers in India",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        },
+        {
+          "quote": "We've got 550 exclusive Chetak stores.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "segment": "Pulsar (150cc+)",
+      "notes": "NS and N series models now contribute 60% of the 150cc plus portfolio.",
+      "evidence": [
+        {
+          "quote": "So, I would say to sum it up, our fastest-growing products are the NS series, which is the 200 and the 160 NS, which are the high performance. And these in H1 contributed to 20% of the portfolio. Then the N series, which contributed 40% of the portfolio.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "segment": "Electric Scooters",
+      "notes": "Market penetration has reached 25% of the scooter segment.",
+      "evidence": [
+        {
+          "quote": "And that's why the penetration level is 25% of scooters. I like to look at it as scooters as the denominator and not 2-wheelers or motorcycles because largely, the cannibalization is occurring for scooters.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Volumes",
+      "value": "15 lakh units",
+      "period": "Q2 FY27",
+      "context": "record quarterly performance",
+      "evidence": [
+        {
+          "quote": "Volumes exceeded 15 lakh units, revenue surpassed INR20,000 crores, EBITDA exceeded INR4,000 crores and profit after tax also crossed another INR3,000 crores.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "metric": "EBITDA margin",
+      "value": "20.9%",
+      "period": "Q2 FY27",
+      "context": "held steady sequentially despite challenging environment",
+      "evidence": [
+        {
+          "quote": "Sequentially, EBITDA margins held steady at 20.9% as we navigated another quarter of a challenging operating environment.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "metric": "Export Volume",
+      "value": "7.8 lakh units",
+      "period": "Q2 FY27",
+      "context": "record high representing 41% year-on-year growth",
+      "evidence": [
+        {
+          "quote": "The BU crossed its highest ever volume of 7.8 lakh units in Q2, a growth of 41% year-on-year.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "3-wheeler Volume",
+      "value": "1.62 lakh units",
+      "period": "Q2 FY27",
+      "context": "highest ever quarterly volumes for the business unit",
+      "evidence": [
+        {
+          "quote": "The business delivered its highest ever quarterly volumes in Q2, achieving sales of 1.62 lakh units and growing year-on-year by 13%.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "Input cost inflation",
+      "value": "3% to 3.5%",
+      "period": "Q2 FY27",
+      "context": "estimated impact as a percentage of revenue",
+      "evidence": [
+        {
+          "quote": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "metric": "Export Market Share",
+      "value": "48%",
+      "period": "H1 FY27",
+      "context": "share of 2-wheeler exports from India",
+      "evidence": [
+        {
+          "quote": "Our market share in 2 two-wheeler exports from India has increased from 44% in FY26 to 48% in H1.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Will the two new platforms mentioned for FY27 cover the 125cc to 250cc range?",
+      "answer": "Yes, two new brands will collectively address the 125cc to 250cc space in both domestic and global markets, complementing the existing Pulsar brand.",
+      "asked_by": "Amyn Pirani",
+      "firm": "JP Morgan",
+      "answered_by": [
+        "Rakesh Sharma"
+      ],
+      "evidence": [
+        {
+          "quote": "And our earlier understanding was that - that was 2 new brands/platforms were primarily for the 125cc. But did I hear it right that it is like a platform for 125 to 250, if you could add some context there?",
+          "speaker": "Amyn Pirani",
+          "role": "analyst",
+          "page": 15
+        },
+        {
+          "quote": "But through 2 new brands, we will address the 125 to 250 segment and some segments within that, subsegments within that, both in India and globally.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question": "What is the expected export run rate for the remainder of the year?",
+      "answer": "Management aims for 750,000 units per quarter, noting that Q3 and January are typically slower months due to the timing of holiday shipments.",
+      "asked_by": "Pramod Kumar",
+      "firm": "UBS Securities",
+      "answered_by": [
+        "Rakesh Sharma"
+      ],
+      "evidence": [
+        {
+          "quote": "Exports, I think we had a phenomenal number in August. I think the market started exploiting that. But you did caution that there were some one-offs there. And just to clarify, you said the quarterly run rate of 2,50,000.",
+          "speaker": "Pramod Kumar",
+          "role": "analyst",
+          "page": 21
+        },
+        {
+          "quote": "So, I would like to say that our goal is to keep doing 7,50,000. And I'm also saying it with the knowledge that the quarter 3 and to some extent, January, they are the low months in any case because you see some parts of Africa and all of Latin America, Philippines, they celebrate Christmas and those sales retails peak up in December.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question": "Can the strong growth in exports be sustained at double-digit levels?",
+      "answer": "Management is optimistic about long-term growth driven by market share expansion, new segments, new countries, and increased collaboration with KTM.",
+      "asked_by": "Amyn Pirani",
+      "firm": "JP Morgan",
+      "answered_by": [
+        "Rakesh Sharma"
+      ],
+      "evidence": [
+        {
+          "quote": "I mean, should we expect this run rate from an absolute volume or growth rate? Like how are the markets? Because I'm guessing that now that you have crossed the previous peak that you had seen in FY22, should we assume that these markets collectively could go down to a more normalized growth level?",
+          "speaker": "Amyn Pirani",
+          "role": "analyst",
+          "page": 15
+        },
+        {
+          "quote": "the combination of market share expansion, new segment opening up and slightly more, let's say, 12 months to 18 months down the road, new country and KTM kicking in. All these 4 things combined make us quite optimistic about the longevity and the slope of the export’s growth.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question": "Will there be further price hikes this quarter to cover inflation?",
+      "answer": "The company covered 30% of estimated inflation with an October hike but is waiting to see market absorption before taking further action.",
+      "asked_by": "Raghunandhan N. L",
+      "firm": "Nuvama Research",
+      "answered_by": [
+        "Dinesh Thapar"
+      ],
+      "evidence": [
+        {
+          "quote": "And is there any further hike expected because now it's the festive season, so the next hike should be typically in January?",
+          "speaker": "Raghunandhan N. L",
+          "role": "analyst",
+          "page": 16
+        },
+        {
+          "quote": "But for the rest, we remain very agile and nimble. And yes, we look at pricing action. I mentioned categorically in my comments that we are also looking at the ability of the market to absorb pricing.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question": "How will increased capacity and competition affect market share in the 2-wheeler EV segment?",
+      "answer": "The intent is to achieve the Number 1 position, treating Chetak as a core priority, though market share may fluctuate based on competitor actions.",
+      "asked_by": "Pramod Kumar",
+      "firm": "UBS Securities",
+      "answered_by": [
+        "Rakesh Sharma"
+      ],
+      "evidence": [
+        {
+          "quote": "So how do you see the market share dynamics playing out? And whether the capacity plus the competition kind of makes pricing a play eventually next year when there's abundant capacity and more stable?",
+          "speaker": "Pramod Kumar",
+          "role": "analyst",
+          "page": 21
+        },
+        {
+          "quote": "I can tell you our intent is to be the Number 1. But whether it will happen this quarter, whether it will happen next to next quarter, maybe somebody has an unfortunate capacity issue, we get it in 1 quarter and then it corrects and then we get back to Number 2.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Unprecedented and persistent input cost inflation creating significant pressure on the business.",
+      "evidence": [
+        {
+          "quote": "The magnitude of this cost escalation is unprecedented, creating significant pressure on the business with inflation of a scale that we would typically see spread over many years.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue.",
+          "speaker": "Dinesh Thapar",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "text": "Deficit monsoon conditions in several states may negatively impact rural demand in the fourth quarter.",
+      "evidence": [
+        {
+          "quote": "Yes, there is an issue in many states, Maharashtra, some of the southern states, Northeast, which have been deficit in the monsoon and there's a drought-like condition over there. And this might play out actually more in quarter 4, when the harvests are supposed to happen.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "text": "High freight rates are impacting retail prices in export markets.",
+      "evidence": [
+        {
+          "quote": "we have to also remember these freight rates and all have to come down a little bit because they're raising retail prices.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "text": "Supply chain issues limited EV shipments to 40,000 units despite a 60,000-unit capacity.",
+      "evidence": [
+        {
+          "quote": "Our capacity is at about 60,000 units. And we could only ship out 40,000 units because there was a snafu with the supply chain, the arrivals, etcetera, there was an unfortunate miss.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "text": "Economic disparity is weakening the entry-level consumer segment.",
+      "evidence": [
+        {
+          "quote": "And this is nothing but a reflection of that unfortunately, the weaker section of the society has become weaker. The stronger part of the society is actually appropriating most of that 6.5% average GDP growth.",
+          "speaker": "Rakesh Sharma",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "score": 1,
+    "label": "confident",
+    "rationale": "Management is highly optimistic about record financial performance and EV growth, though tempered by concerns over unprecedented inflation and rural demand.",
+    "evidence": [
+      {
+        "quote": "It was a festival of records in Q2, 5 of them at the corporate level, highest ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+        "speaker": "Rakesh Sharma",
+        "role": "management",
+        "page": 3
+      },
+      {
+        "quote": "The magnitude of this cost escalation is unprecedented, creating significant pressure on the business with inflation of a scale that we would typically see spread over many years.",
+        "speaker": "Dinesh Thapar",
+        "role": "management",
+        "page": 7
+      },
+      {
+        "quote": "And we are delighted by that because, as you know, we were out of the scooters. And let's say, in 3 years' time, it reaches 50% of scooters. We are being handed back a large, lovely segment.",
+        "speaker": "Rakesh Sharma",
+        "role": "management",
+        "page": 18
+      },
+      {
+        "quote": "So, we are bullish about its continuing penetration for the reasons which I mentioned in my previous remarks. We are putting our money where our mouth is when it comes to the network.",
+        "speaker": "Rakesh Sharma",
+        "role": "management",
+        "page": 20
+      }
+    ]
+  },
+  "transcript": {
+    "pages": 22,
+    "words": 11531,
+    "sha256": "0c1f9aacd3d23301fabd5ccdbdf6e5c54f71669480267f26e96b38aad465ded6",
+    "ocr_pages": [],
+    "warnings": []
+  },
+  "provenance": {
+    "schema_version": "1.0",
+    "prompt_versions": {
+      "map": "map-v2",
+      "reduce": "reduce-v2"
+    },
+    "models_used": [
+      "gemini-3-flash-preview"
+    ],
+    "llm_calls": 1,
+    "tokens_in": 4218,
+    "tokens_out": 5734,
+    "chunks": 3,
+    "notes_extracted": 48,
+    "notes_grounded": 37,
+    "notes_dropped": 11,
+    "items_dropped": 0,
+    "generated_at": "2026-11-26T19:16:32+00:00",
+    "duration_s": 22.1
+  }
+}

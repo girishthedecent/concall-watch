@@ -1,0 +1,690 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "nse_symbol": "SUNPHARMA",
+  "scrip_code": "524715",
+  "isin": "INE044A01028",
+  "sector": "Pharmaceuticals",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-30",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+  "sources": [
+    {
+      "exchange": "NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+      "filed_at": "2026-11-04T19:15:34+05:30",
+      "reference": "SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Sun Pharma maintains high single-digit revenue growth guidance for FY27 despite double-digit growth in the first half.",
+      "evidence": [
+        {
+          "quote": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "text": "Management identified factors for the US Ilumya slowdown and implemented interventions, expecting a return to typical growth patterns over the next few quarters.",
+      "evidence": [
+        {
+          "quote": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors. This is a key reason behind slower growth in global innovative medicines.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 5
+        },
+        {
+          "quote": "we have identified a few key things that have led to the slowdown. We put key interventions in place already.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "we have identified a few key things that have led to the slowdown. We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "text": "India business continues to outperform the market with 8.6% share, driven by robust volume and new product growth.",
+      "evidence": [
+        {
+          "quote": "Sun Pharma is ranked number 1 and holds 8.6% market share in over INR2,618 billion Indian pharmaceutical market as per Pharmarack MAT September '26. Corresponding market share for the previous period was 8.3%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "if you have seen AWACS number, the IPM is growing by 1.6% in terms of volume, and we are growing by 6%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "For the quarter ending September '26, we grew higher than IPM, and we had done well across all major represented therapy areas.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "text": "The Organon acquisition remains on track to close in Q4 FY27, with financing separate from recent domestic NCD issuances.",
+      "evidence": [
+        {
+          "quote": "We are now on track to close the transaction as per earlier communicated timelines, that is Q4 of FY27.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "Secondly, the NCDs that we issued now is not part of transaction financing. This is part of our normal financing to repay some of our current borrowings.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 18
+        },
+        {
+          "quote": "And this is a rupee financing and what we are talking of Organon is mostly dollar and euro. So these are not apples-to-apples to compare.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "EBITDA growth outpaced revenue growth in Q2 FY27 when adjusted for the impact of lenalidomide sales in the previous year.",
+      "evidence": [
+        {
+          "quote": "Please note that Q2 FY26 had some benefit from lenalidomide sales. Adjusted for lenalidomide, EBITDA growth has outpaced revenue growth.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "text": "India's growth is highly robust, with 50% to 60% of the expansion derived from volume and new products rather than just pricing.",
+      "evidence": [
+        {
+          "quote": "almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        },
+        {
+          "quote": "So what I'm trying to say, our growth is quite robust in terms of volume and we are growing by volume and new products. So almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "text": "In the US specialty segment, Unloxcyt has been elevated to a preferred agent in NCCN guidelines, reinforcing its clinical relevance.",
+      "evidence": [
+        {
+          "quote": "we recently had an update to the NCCN guidelines. And really, what that means now is Unloxcyt is a preferred agent",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 8
+        },
+        {
+          "quote": "Unloxcyt's elevation to a Category 2A preferred recommendation in the NCCN guidelines reinforces its growing clinical relevance in advanced CSCC.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "text": "The company's recent NCD issuance was specifically for refinancing existing debt and not intended for transaction financing.",
+      "evidence": [
+        {
+          "quote": "Secondly, the NCDs that we issued now is not part of transaction financing. This is part of our normal financing to repay some of our current borrowings.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "text": "Sun Pharma is currently in the prelaunch phase for its PCSK9 inhibitor in Europe following EMA approval.",
+      "evidence": [
+        {
+          "quote": "So right now, what we said, we are in a prelaunch phase, and we'll keep you updated as we move from one market to another market.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Management is maintaining its high single-digit top-line growth guidance for the full FY27 period.",
+      "evidence": [
+        {
+          "quote": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "text": "R&D spending is expected to ramp up significantly in H2 FY27 to meet the full-year guidance of 6% to 7%.",
+      "evidence": [
+        {
+          "quote": "These numbers are tracking lower than our intended R&D spend, but we expect the second half of the year to catch up some of this R&D spend.",
+          "speaker": "Dilip Shanghvi",
+          "role": "management",
+          "page": 6
+        },
+        {
+          "quote": "we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance that we've shared with people.",
+          "speaker": "Dilip Shanghvi",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "text": "Ilumya is expected to return to typical growth patterns over the next few quarters, aided by interventions and a psoriatic arthritis launch.",
+      "evidence": [
+        {
+          "quote": "those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        },
+        {
+          "quote": "we have identified a few key things that have led to the slowdown. We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "text": "A soft launch for Ilumya's psoriatic arthritis indication is planned for November 2026, followed by a full launch.",
+      "evidence": [
+        {
+          "quote": "We are planning for a soft launch in November with a full launch in the following months.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "text": "The Organon acquisition is expected to close in the fourth quarter of FY27.",
+      "evidence": [
+        {
+          "quote": "We are now on track to close the transaction as per earlier communicated timelines, that is Q4 of FY27.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "text": "Pricing and reimbursement processes for new products in individual European countries are expected to take 6 to 12 months.",
+      "evidence": [
+        {
+          "quote": "And usually, this process goes from anywhere from 6 months to 12 months, depending on the market and depending on the dossier kind of queries we can get.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "text": "Management expects it will take 3 to 4 years to fully build out new products like GLP-1 in the Indian market.",
+      "evidence": [
+        {
+          "quote": "And usually, our experience is it takes 3, 4 years for you to build any new product.\nSo GLP-1 will also go through that phase, yes.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "India",
+      "notes": "Market share increased to 8.6% from 8.3%; volume growth of 6% significantly outperformed the IPM volume growth of 1.6%.",
+      "evidence": [
+        {
+          "quote": "Sun Pharma is ranked number 1 and holds 8.6% market share in over INR2,618 billion Indian pharmaceutical market as per Pharmarack MAT September '26. Corresponding market share for the previous period was 8.3%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        },
+        {
+          "quote": "if you have seen AWACS number, the IPM is growing by 1.6% in terms of volume, and we are growing by 6%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "segment": "US Specialty",
+      "notes": "Experienced a slowdown in Ilumya growth due to execution and market factors; Unloxcyt gained preferred status in NCCN guidelines.",
+      "evidence": [
+        {
+          "quote": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors. This is a key reason behind slower growth in global innovative medicines.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 5
+        },
+        {
+          "quote": "we recently had an update to the NCCN guidelines. And really, what that means now is Unloxcyt is a preferred agent",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 8
+        },
+        {
+          "quote": "we have identified a few key things that have led to the slowdown. We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "segment": "US Generics",
+      "notes": "Launched 5 new generic products during the quarter, which contributed to growth.",
+      "evidence": [
+        {
+          "quote": "I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "segment": "Emerging Markets",
+      "notes": "Achieved 7.6% constant currency growth, driven by product launches across several markets.",
+      "evidence": [
+        {
+          "quote": "This quarter, we did a constant currency growth of 7.6%. And this was again driven by product launches across several markets.",
+          "speaker": "Abhishek Sharma",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "segment": "Europe",
+      "notes": "Currently in prelaunch phase for PCSK9 inhibitor; navigating country-specific pricing and reimbursement timelines.",
+      "evidence": [
+        {
+          "quote": "So right now, what we said, we are in a prelaunch phase, and we'll keep you updated as we move from one market to another market.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        },
+        {
+          "quote": "And usually, this process goes from anywhere from 6 months to 12 months, depending on the market and depending on the dossier kind of queries we can get.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Gross margin",
+      "value": "80.8%",
+      "period": "Q2 FY27",
+      "context": "higher than previous year due to product mix and currency tailwinds",
+      "evidence": [
+        {
+          "quote": "Gross margin was at 80.8% for the quarter, higher than the same period last year, largely on account of a better product mix and favorable currency tailwinds.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "metric": "Market share (India)",
+      "value": "8.6%",
+      "period": "MAT September 2026",
+      "context": "increased from 8.3% in the previous period",
+      "evidence": [
+        {
+          "quote": "Sun Pharma is ranked number 1 and holds 8.6% market share in over INR2,618 billion Indian pharmaceutical market as per Pharmarack MAT September '26. Corresponding market share for the previous period was 8.3%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "metric": "Volume growth (India)",
+      "value": "6%",
+      "period": "Q2 FY27",
+      "context": "compared to IPM volume growth of 1.6%",
+      "evidence": [
+        {
+          "quote": "if you have seen AWACS number, the IPM is growing by 1.6% in terms of volume, and we are growing by 6%.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "metric": "Constant currency growth (Emerging Markets)",
+      "value": "7.6%",
+      "period": "Q2 FY27",
+      "context": "driven by product launches across markets",
+      "evidence": [
+        {
+          "quote": "This quarter, we did a constant currency growth of 7.6%. And this was again driven by product launches across several markets.",
+          "speaker": "Abhishek Sharma",
+          "role": "management",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "metric": "New product launches (US Generics)",
+      "value": "5",
+      "period": "Q2 FY27",
+      "context": "contributed to segment growth",
+      "evidence": [
+        {
+          "quote": "I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "metric": "R&D spend guidance",
+      "value": "6% to 7%",
+      "period": "FY27",
+      "context": "expected to ramp up significantly in subsequent quarters",
+      "evidence": [
+        {
+          "quote": "we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance that we've shared with people.",
+          "speaker": "Dilip Shanghvi",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "What is driving the slowdown in US Ilumya growth and what is the recovery timeline?",
+      "answer": "The slowdown was caused by execution issues and market factors. Management has implemented interventions and expects a return to typical growth over the next few quarters, supported by the psoriatic arthritis launch.",
+      "asked_by": "Kunal Dhamesha",
+      "firm": "Macquarie Capital",
+      "answered_by": [
+        "Richard Ascroft"
+      ],
+      "evidence": [
+        {
+          "quote": "can you highlight what is driving that? And what kind of actions we have taken? And what's the time line in terms of the recovery in the growth?",
+          "speaker": "Kunal Dhamesha",
+          "role": "analyst",
+          "page": 7
+        },
+        {
+          "quote": "we have identified a few key things that have led to the slowdown. We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question": "When will Leqselvi and Unloxcyt contribute meaningfully to US specialty revenue?",
+      "answer": "Management is confident in both; Unloxcyt is now a preferred agent in NCCN guidelines with durable data, and Leqselvi is showing speed and durability of efficacy in clinical use.",
+      "asked_by": "Neha Manpuria",
+      "firm": "Bank of America",
+      "answered_by": [
+        "Richard Ascroft"
+      ],
+      "evidence": [
+        {
+          "quote": "when should we start seeing meaningful contribution from these 2 launches?",
+          "speaker": "Neha Manpuria",
+          "role": "analyst",
+          "page": 8
+        },
+        {
+          "quote": "Already, we see month-over-month improvements in share.\nI would say the same for Leqselvi. We also recently announced new data for Leqselvi.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question": "Is the 17% growth in the India business broad-based across therapies?",
+      "answer": "Yes, growth is robust across all 12 major therapeutic areas, with 50-60% coming from volume and new products and the remainder from pricing.",
+      "asked_by": "Kunal Dhamesha",
+      "firm": "Macquarie Capital",
+      "answered_by": [
+        "Kirti Ganorkar"
+      ],
+      "evidence": [
+        {
+          "quote": "Is it broad-based in terms of therapy areas? And if you could also share some details on volume growth versus the new product introduction versus pricing?",
+          "speaker": "Kunal Dhamesha",
+          "role": "analyst",
+          "page": 12
+        },
+        {
+          "quote": "the India business growth is across therapy areas. So all the therapy areas we are present, like there are 12 major therapeutic areas where we are present. We are doing well both in terms of performance on prescription as well as value.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question": "Did regulators order the cessation of ophthalmic production at the Assam plant?",
+      "answer": "Management did not comment on media reports but confirmed they voluntarily recalled 11 products and temporarily ceased manufacturing for remedial actions while keeping regulators informed.",
+      "asked_by": "Vishal Manchanda",
+      "firm": "Systematix",
+      "answered_by": [
+        "Kirti Ganorkar"
+      ],
+      "evidence": [
+        {
+          "quote": "There's a media article citing that the Indian drug regulator has asked Sun Pharma to discontinue production of ophthalmic products from its Assam plant. Can you comment whether this is true",
+          "speaker": "Vishal Manchanda",
+          "role": "analyst",
+          "page": 14
+        },
+        {
+          "quote": "what I can say is that there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities, and we have kept the Indian regulator informed about it.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question": "What is the outlook for GLP-1 products like semaglutide in India?",
+      "answer": "While it takes 3 to 4 years to build a new product, GLP-1 drugs are performing well globally, and even low patient penetration represents a large opportunity.",
+      "asked_by": "Surya Patra",
+      "firm": "PhillipCapital",
+      "answered_by": [
+        "Kirti Ganorkar"
+      ],
+      "evidence": [
+        {
+          "quote": "is it fair to believe that the product or the segment will see a growth in the subsequent year, second year?",
+          "speaker": "Surya Patra",
+          "role": "analyst",
+          "page": 17
+        },
+        {
+          "quote": "And usually, our experience is it takes 3, 4 years for you to build any new product.\nSo GLP-1 will also go through that phase, yes.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question": "How is the Organon transaction being financed relative to recent NCD filings?",
+      "answer": "The recent 8.2% NCDs were rupee-denominated for normal refinancing. Organon debt will be mostly dollar and euro-denominated, aligning with Organon's current weighted average cost of debt.",
+      "asked_by": "Ashutosh Kumar Jha",
+      "firm": "Balyasny Asset Management",
+      "answered_by": [
+        "Jayashree Satagopan"
+      ],
+      "evidence": [
+        {
+          "quote": "just wanted to understand what is the exact structuring of the debt piece of the transaction that we are thinking of on Organon?",
+          "speaker": "Ashutosh Kumar Jha",
+          "role": "analyst",
+          "page": 18
+        },
+        {
+          "quote": "And this is a rupee financing and what we are talking of Organon is mostly dollar and euro. So these are not apples-to-apples to compare.",
+          "speaker": "Jayashree Satagopan",
+          "role": "management",
+          "page": 18
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Slowdown in the US Ilumya business impacting global innovative medicine growth.",
+      "evidence": [
+        {
+          "quote": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors. This is a key reason behind slower growth in global innovative medicines.",
+          "speaker": "Richard Ascroft",
+          "role": "management",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "text": "Voluntary recall of 11 ophthalmology products and temporary cessation of manufacturing at the Assam plant.",
+      "evidence": [
+        {
+          "quote": "there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 14
+        },
+        {
+          "quote": "what I can say is that there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities, and we have kept the Indian regulator informed about it.",
+          "speaker": "Kirti Ganorkar",
+          "role": "management",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "text": "R&D spending currently tracking lower than intended levels, requiring a significant catch-up in the second half.",
+      "evidence": [
+        {
+          "quote": "These numbers are tracking lower than our intended R&D spend, but we expect the second half of the year to catch up some of this R&D spend.",
+          "speaker": "Dilip Shanghvi",
+          "role": "management",
+          "page": 6
+        },
+        {
+          "quote": "we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance that we've shared with people.",
+          "speaker": "Dilip Shanghvi",
+          "role": "management",
+          "page": 9
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "score": 1,
+    "label": "confident",
+    "rationale": "Management expressed strong confidence in the India business's volume-led growth and the recovery of the US Ilumya business through specific interventions and new indications.",
+    "evidence": [
+      {
+        "quote": "For the quarter ending September '26, we grew higher than IPM, and we had done well across all major represented therapy areas.",
+        "speaker": "Kirti Ganorkar",
+        "role": "management",
+        "page": 4
+      },
+      {
+        "quote": "We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+        "speaker": "Richard Ascroft",
+        "role": "management",
+        "page": 7
+      },
+      {
+        "quote": "So what I'm trying to say, our growth is quite robust in terms of volume and we are growing by volume and new products. So almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+        "speaker": "Kirti Ganorkar",
+        "role": "management",
+        "page": 13
+      },
+      {
+        "quote": "But I think you should look at -- even if you get a few percentage of the total patients, it's still going to be a very, very large product.",
+        "speaker": "Dilip Shanghvi",
+        "role": "management",
+        "page": 17
+      }
+    ]
+  },
+  "transcript": {
+    "pages": 19,
+    "words": 6865,
+    "sha256": "b84e5abff1ac824625e0ede73942a42991a6d717177d32d1d2afe8f96a5afeff",
+    "ocr_pages": [],
+    "warnings": []
+  },
+  "provenance": {
+    "schema_version": "1.0",
+    "prompt_versions": {
+      "map": "map-v2",
+      "reduce": "reduce-v2"
+    },
+    "models_used": [
+      "gemini-3-flash-preview"
+    ],
+    "llm_calls": 1,
+    "tokens_in": 4120,
+    "tokens_out": 3614,
+    "chunks": 3,
+    "notes_extracted": 47,
+    "notes_grounded": 38,
+    "notes_dropped": 9,
+    "items_dropped": 0,
+    "generated_at": "2026-11-26T19:16:10+00:00",
+    "duration_s": 21.9
+  }
+}

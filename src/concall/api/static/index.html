@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concall desk</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Concall desk</div>
+  <div class="meta">
+    <span id="conn" class="conn off" title="WebSocket">offline</span>
+    <a href="/docs" target="_blank" rel="noopener">API</a>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="side">
+    <div class="side-head">Companies</div>
+    <ul id="companies" class="companies"></ul>
+    <div class="side-head">Live feed</div>
+    <ol id="feed" class="feed"></ol>
+  </aside>
+
+  <section id="reader" class="reader">
+    <p class="empty">Pick a company. Summaries appear here as soon as their transcript is filed and processed.</p>
+  </section>
+</main>
+
+<template id="tpl-company">
+  <li><button type="button" class="company">
+    <span class="c-name"></span>
+    <span class="c-sub"><span class="c-sym"></span><span class="c-q"></span></span>
+    <span class="status"></span>
+  </button></li>
+</template>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
