@@ -21,7 +21,19 @@ Maruti Suzuki, Mahindra & Mahindra, Bajaj Auto (auto) · Sun Pharma, Dr. Reddy's
 
 ## Run it
 
-Needs Python 3.12 and [uv](https://docs.astral.sh/uv/), or just Docker.
+### Prerequisites
+
+| What | Needed for | How to get it |
+|---|---|---|
+| [uv](https://docs.astral.sh/uv/) | running locally | `curl -LsSf https://astral.sh/uv/install.sh \| sh` (macOS/Linux) or `pip install uv` |
+| Python 3.12 | running locally | nothing to do: uv downloads it if it's missing (`.python-version`) |
+| A Gemini API key | summaries | free at <https://aistudio.google.com/apikey>; several keys (from different projects) give more free quota |
+| Docker (optional) | running without uv | Docker with Compose v2; replaces uv and Python |
+| Tesseract (optional) | scanned PDFs only | `sudo apt install tesseract-ocr` / `brew install tesseract`; without it, scanned pages are reported instead of read |
+
+Port 8000 must be free (or set `PORT` in `.env`).
+
+### Start
 
 ```bash
 cp .env.example .env          # put your Gemini key(s) in GEMINI_API_KEYS (comma-separated)
